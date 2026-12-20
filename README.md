@@ -31,6 +31,31 @@
 
 ---
 
+## 📱 How to Use on Mobile (iPhone & Android — No App Store Needed)
+
+This app is an **offline-first Progressive Web App (PWA)**. Install it straight to your phone's home screen in 10 seconds — no App Store or Google Play download required.
+
+### 1. Install to Home Screen
+- **iPhone (Safari):**
+  1. Open https://nz-elec-fde.pages.dev/?lang=en in **Safari**.
+  2. Tap the **Share** button (square with upward arrow).
+  3. Scroll down and tap **Add to Home Screen** → **Add**.
+- **Android (Chrome):**
+  1. Open https://nz-elec-fde.pages.dev/?lang=en in **Chrome**.
+  2. Tap the **⋮** menu (top right) → **Install app** or **Add to Home screen**.
+
+*(Bilingual UI option: open https://nz-elec-fde.pages.dev/ and toggle English / 中文 anytime in the top-right corner — all exported PDFs and statutory filings stay strictly NZ English.)*
+
+### 2. On-Site Field Workflow
+- **Fast Navigation**: Use the bottom 5-tab bar (**Stages / Forms / Comply / Docs / Log**); tap **Show Site Details & PEW Risk** at the top to edit EWRB/ICP/BC details anytime.
+- **Zero-Typing Tools**: Tap the floating **`📷 Quick Snap`** button to photograph switchboards, test meters, or documents straight into the IndexedDB vault, or **`🎤 Quick Voice`** to log progress hands-free.
+- **30-Second Certificates**: Tap **`⚡ 30s Quick CoC / ESC`** to pick a job preset, enter Section 8 test values, and export any of the **4 official NZ PDFs** (`WKS-14 CoC/ESC`, `Standalone ESC`, `Temp Supply CoC`, `EWRB RoI`).
+- **Instant Mobile Share**: Right after exporting a PDF, tap **`📤 Share PDF (WhatsApp/Email)`** to send it straight to the homeowner, builder, or Electrical Inspector via **WhatsApp, Email, or AirDrop**.
+- **Offline `.zip` Backup**: In the **Docs** tab, tap **`📦 Download Full Archive (.zip)`** or **`🏛️ Gov / Council Pack (.zip)`** to save the entire project folder straight to your phone's **Files** app.
+- **One-Tap Updates**: Whenever a new version launches, tap the **`⚡ v7.6`** badge in the top-right corner to clear cached app files and load the latest release without losing any saved jobs.
+
+---
+
 ## AS/NZS 3000:2018 Section 8 Quick Reference (NZ Residential)
 
 | Mandatory Test | Pass Limit | Key Notes |
