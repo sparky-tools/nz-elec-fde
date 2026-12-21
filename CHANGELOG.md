@@ -1,5 +1,14 @@
 # Changelog
 
+## v7.7 (2026-12-21)
+- **NZDT (+13) Timezone Fix**: Fixed 1-day-off UTC date shift across `addWorkingDays`, `addCalendarDays`, `addYears`, `todayISO`, and PDF generation dates so 20-working-day ESC deadlines and 7-year ESR 2010 retention dates match New Zealand local time accurately.
+- **Official PDF & Naming Polish**:
+  - `F04` Temp Supply CoC now includes Building Consent (`BC`) and `ICP` numbers in Location Details when provided.
+  - `F03` renamed from hardcoded `ORION-ICP` to generic `LINES-ICP` for nationwide New Zealand lines networks.
+  - `F06` smoke alarm quantities now use clean singular/plural grammar (`1 unit` / `N units`).
+  - `Council_CCC_Summary` now renders clean English Stage titles without leftover digits/Chinese prefixes.
+- **Public Synthetic Sample Pack**: Published full fictional Rolleston, Selwyn new-build PDF previews, 6 sample PDFs, and downloadable 10-file Council Submission `.zip` on Release `v7.7`.
+
 ## v7.6 (2026-12-17)
 - **Inline AI Compliance Pre-Check**: Run Layer 1 local rules + built-in Gemini AI checks directly inside the form editor modal without switching tabs.
 - **1-Click Apply Description**: Insert compliant NZ English `Description of Work` straight into the active form and auto-save.

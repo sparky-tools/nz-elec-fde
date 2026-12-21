@@ -1,4 +1,4 @@
-# NZ Residential Electrical Compliance & FDE Hub (`v7.6`)
+# NZ Residential Electrical Compliance & FDE Hub (`v7.7`)
 
 > **Free offline-first PWA for New Zealand Licensed Electricians (EWRB)** — Auto-fill official **WorkSafe WKS-14 CoC & ESC** and **EWRB Record of Inspection (RoI)** PDFs, verify **AS/NZS 3000:2018 Section 8** tests, and export 1-click **Council CCC (B-414 / Form 6)** `.zip` archives.
 
@@ -14,13 +14,28 @@
 - **Launch Web / Mobile PWA (NZ English):** https://nz-elec-fde.pages.dev/?lang=en
 - **Launch Web / Mobile PWA (Bilingual UI, strictly NZ English PDFs):** https://nz-elec-fde.pages.dev/
 - **Online Compliance Guides:** https://nz-elec-fde.pages.dev/guides/
+- **Sample Output Pack (`v7.7` Release ZIP):** https://github.com/sparky-tools/nz-elec-fde/releases/tag/v7.7
 - **Report a Bug / Request a Feature:** [GitHub Issues](https://github.com/sparky-tools/nz-elec-fde/issues)
 - **Privacy Policy & Statutory Disclaimer:** [PRIVACY.md](./PRIVACY.md)
 - **Support Contact:** `electricalfde@gmail.com`
 
 ---
 
-## Key Features (`v7.6`)
+## See Real Generated Output (100% Synthetic NZ New-Build Sample)
+
+Below are actual PDFs generated end-to-end by **v7.7** for a **100% fictional** Rolleston, Selwyn new build (`42 Kauri Crescent, Rolleston, Selwyn 7614` · `BC260418` · `ICP 0000884210OR4F2` · *synthetic data only*):
+
+| Official WorkSafe WKS-14 CoC & ESC | Official EWRB Record of Inspection (RoI) | Council CCC Pre-Submission Summary |
+| :---: | :---: | :---: |
+| [![WKS-14 CoC & ESC Preview](./samples/42-kauri-crescent-rolleston/previews/preview-wks14-coc-esc.png)](./samples/42-kauri-crescent-rolleston/pdfs/OFFICIAL-WKS14-CoC-ESC-COC-2026-042.pdf) | [![EWRB RoI Preview](./samples/42-kauri-crescent-rolleston/previews/preview-ewrb-roi.png)](./samples/42-kauri-crescent-rolleston/pdfs/OFFICIAL-EWRB-RoI-ROI-2026-042.pdf) | [![Council CCC Summary Preview](./samples/42-kauri-crescent-rolleston/previews/preview-council-ccc-summary.png)](./samples/42-kauri-crescent-rolleston/pdfs/Council_CCC_Summary_42_Kauri_Crescent_Rolles_20261221.pdf) |
+
+- **ESR 2010 Reg 70 built-in:** The **EWRB RoI Inspector signature is intentionally left blank** because only an independent Electrical Inspector may sign High-Risk PEW inspections.
+- **Browse all 6 sample PDFs:** [`samples/42-kauri-crescent-rolleston/`](./samples/42-kauri-crescent-rolleston/README.md) (WKS-14 CoC/ESC, Standalone ESC, Temp Supply CoC, EWRB RoI, Section 8 Test Sheet, Council CCC Summary).
+- **Download complete 10-file Council Submission `.zip`:** [Release `v7.7` — `Sample_Council_Submission_Pack_42_Kauri_Crescent_v7.7.zip`](https://github.com/sparky-tools/nz-elec-fde/releases/tag/v7.7)
+
+---
+
+## Key Features (`v7.7`)
 
 - **30-Second Quick Certificate Mode**: 1-screen express workflow for small jobs, MSB upgrades, EV chargers, heat pumps, solar PV, temp supply, and maintenance — supports all **4 official NZ government PDFs** (`WKS-14 CoC/ESC`, `WKS-14 Standalone ESC`, `Temp Supply CoC`, `EWRB RoI`) with 10 NZ job presets + Custom.
 - **Zero-Duplicate Profile Sync**: Save Electrician Name, EWRB Practising Licence, Company, Contact Details, and handwritten e-Signature once — auto-fills every new job and all 11 statutory templates.
@@ -52,7 +67,7 @@ This app is an **offline-first Progressive Web App (PWA)**. Install it straight 
 - **30-Second Certificates**: Tap **`⚡ 30s Quick CoC / ESC`** to pick a job preset, enter Section 8 test values, and export any of the **4 official NZ PDFs** (`WKS-14 CoC/ESC`, `Standalone ESC`, `Temp Supply CoC`, `EWRB RoI`).
 - **Instant Mobile Share**: Right after exporting a PDF, tap **`📤 Share PDF (WhatsApp/Email)`** to send it straight to the homeowner, builder, or Electrical Inspector via **WhatsApp, Email, or AirDrop**.
 - **Offline `.zip` Backup**: In the **Docs** tab, tap **`📦 Download Full Archive (.zip)`** or **`🏛️ Gov / Council Pack (.zip)`** to save the entire project folder straight to your phone's **Files** app.
-- **One-Tap Updates**: Whenever a new version launches, tap the **`⚡ v7.6`** badge in the top-right corner to clear cached app files and load the latest release without losing any saved jobs.
+- **One-Tap Updates**: Whenever a new version launches, tap the **`⚡ v7.7`** badge in the top-right corner to clear cached app files and load the latest release without losing any saved jobs.
 
 ---
 
