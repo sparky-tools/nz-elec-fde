@@ -21,6 +21,41 @@
 
 ---
 
+## ⚡ 30-Second Quick CoC / ESC Mode (1-Screen Express Certificates)
+
+Most daily sparky jobs don't need an 8-stage new-build tracker. **30-Second Quick CoC / ESC Mode** puts everything on **one mobile-friendly screen** so you can finish your statutory paperwork before leaving the driveway.
+
+### How It Works (3 Steps — Under 30 Seconds)
+1. **Tap `⚡ 30s Quick CoC / ESC` & Pick a Preset** — Choose the official form and job preset. Your **EWRB Practising Licence**, name, company details, and **handwritten e-Signature** auto-fill from your saved profile.
+2. **Enter Address + AS/NZS 3000 Section 8 Readings** — Type the installation address (optional `BC` / `15-digit ICP` / Client Name) and your test results (**Earth Continuity ≤ 0.5 Ω**, **IR ≥ 1.0 MΩ**, **RCD ≤ 300 ms**, **EFLI**, **Polarity**) with a live **PASS / FAIL** validation badge.
+3. **Export Official PDF & Share Immediately** — Generates a flattened, regulation-aligned official NZ PDF, auto-archives it locally for **7-year ESR 2010 retention**, and lets you tap **`📤 Share PDF`** straight to **WhatsApp, Email, or AirDrop**.
+
+### All 4 Official NZ Government PDFs Included
+| Form | When to Use |
+| --- | --- |
+| **WKS-14 CoC & ESC** *(Combined)* | New sub-circuits, MSB upgrades, EV chargers, heat pumps, alterations & additions |
+| **WKS-14 Standalone ESC** | Low-risk maintenance & like-for-like replacements |
+| **WKS-14 Builder's Temp Supply CoC** | Temporary construction power boards (supports optional BC & ICP) |
+| **EWRB Record of Inspection (RoI)** | Pre-filled High-Risk PEW pack for your independent Electrical Inspector (**Inspector signature intentionally left blank per ESR 2010 Reg 70**) |
+
+### 10 Built-In NZ Residential Presets (+ Custom Scope)
+Each preset auto-fills compliant **New Zealand English** `Description of Work` and the correct **PEW Risk classification**:
+- `New Power & IC-F Lighting Sub-Circuits` *(General)*
+- `Main Switchboard (MSB) Upgrade & MEN Earthing` *(High-Risk)*
+- `Dedicated 32A EV Charger Circuit` *(General)*
+- `Heat Pump / Hot Water Cylinder Circuit` *(General)*
+- `Oven & Induction Cooktop Circuit` *(General)*
+- `Bathroom Extraction Fan & Towel Rail` *(General)*
+- `Grid-Connected Solar PV & Battery Inverter` *(High-Risk)*
+- `Spa Pool / Detached Shed Submain` *(General)*
+- `Builder's Temporary Supply Board` *(High-Risk)*
+- `Like-for-Like Maintenance / Replacement` *(Low-Risk)*
+- `Custom Scope` *(write your own NZ English description)*
+
+> **Try it right now (free, no sign-up, works offline):** [**⚡ Launch 30s Quick CoC / ESC →**](https://nz-elec-fde.pages.dev/?lang=en)
+
+---
+
 ## See Real Generated Output (100% Synthetic NZ New-Build Sample)
 
 Below are actual PDFs generated end-to-end by **v7.7** for a **100% fictional** Rolleston, Selwyn new build (`42 Kauri Crescent, Rolleston, Selwyn 7614` · `BC260418` · `ICP 0000884210OR4F2` · *synthetic data only*):
