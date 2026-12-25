@@ -141,3 +141,5 @@ This app is an **offline-first Progressive Web App (PWA)**. Install it straight 
 ---
 
 > **Disclaimer**: Independent compliance productivity tool — not affiliated with or endorsed by WorkSafe NZ, EWRB, MBIE, or any Council BCA. Under ESR 2010, legal responsibility for electrical safety and certification remains solely with the signing Licensed Electrical Practitioner.
+>
+> **Copyright**: © 2026 INPROJECTS LIMITED (NZBN 9429049292558), trading as Sparky Tools NZ. All rights reserved. Official WKS-14 & EWRB RoI templates remain Crown Copyright of WorkSafe New Zealand / EWRB.
